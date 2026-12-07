@@ -1,0 +1,16 @@
+/*========== ZOTTAR GROTESK (REGULAR + ITALIC) ==========*/
+@font-face {
+    font-family: 'Zottar Grotesk';
+    src: url('../fonts/ZottarGroteskRegular.ttf') format('truetype');
+    font-weight: 400 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Zottar Grotesk';
+    src: url('../fonts/ZottarGroteskItalic.ttf') format('truetype');
+    font-weight: 400 900;
+    font-style: italic;
+    font-display: swap;
+}
